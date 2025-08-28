@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BasketGol - Venta de Camisetas</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #ff6f00;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+        h1 {
+            margin: 0;
+        }
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 20px auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #ff6f00;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: center;
+        }
+        th {
+            background-color: #ffcc80;
+        }
+        .note {
+            font-size: 0.9em;
+            color: #555;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #ff6f00;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>BasketGol</h1>
+        <p>Venta de camisetas de fútbol y baloncesto</p>
+    </header>
+
+    <div class="container">
+        <h2>Camisetas de Fútbol</h2>
+        <table>
+            <tr><th>Cantidad</th><th>Precio</th></tr>
+            <tr><td>1 camiseta</td><td>35€</td></tr>
+            <tr><td>3 camisetas</td><td>90€</td></tr>
+        </table>
+        <p>Tallas: S - XXL</p>
+        <p class="note">Nombre y dorsal por 5€ adicionales</p>
+
+        <h3>Camiseta Sorpresa de Fútbol</h3>
+        <table>
+            <tr><th>Cantidad</th><th>Precio</th></tr>
+            <tr><td>1 camiseta</td><td>30€</td></tr>
+            <tr><td>3 camisetas</td><td>75€</td></tr>
+            <tr><td>5 camisetas</td><td>125€</td></tr>
+            <tr><td>10 camisetas</td><td>250€</td></tr>
+        </table>
+        <p>Tallas: S - XXL</p>
+        <p class="note">Nombre y dorsal incluido</p>
+
+        <h3>Camisetas Especiales/Retro de Fútbol</h3>
+        <table>
+            <tr><th>Cantidad</th><th>Precio</th></tr>
+            <tr><td>1 camiseta</td><td>40€</td></tr>
+            <tr><td>3 camisetas</td><td>100€</td></tr>
+        </table>
+        <p>Tallas: S - XXL</p>
+        <p class="note">Nombre y dorsal incluido</p>
+
+        <h2>Camisetas de Baloncesto</h2>
+        <table>
+            <tr><th>Cantidad</th><th>Precio</th></tr>
+            <tr><td>1 camiseta</td><td>30€</td></tr>
+            <tr><td>3 camisetas</td><td>75€</td></tr>
+        </table>
+        <p>Tallas: S - XXL</p>
+        <p class="note">Nombre y dorsal por 5€ adicionales</p>
+
+        <h3>Camiseta Sorpresa de Baloncesto</h3>
+        <table>
+            <tr><th>Cantidad</th><th>Precio</th></tr>
+            <tr><td>1 camiseta</td><td>25€</td></tr>
+            <tr><td>3 camisetas</td><td>70€</td></tr>
+            <tr><td>5 camisetas</td><td>115€</td></tr>
+            <tr><td>10 camisetas</td><td>220€</td></tr>
+        </table>
+        <p>Tallas: S - XXL</p>
+        <p class="note">Nombre y dorsal incluido</p>
+
+        <h2>Cómo Realizar el Pedido</h2>
+        <p>Para terminar y realizar el pago, envía un mensaje al <strong>688897016</strong> con tu dirección, código postal y ciudad.</p>
+    </div>
+
+    <footer>
+        &copy; 2025 BasketGol - Todos los derechos reservados
+    </footer>
+</body>
+</html>
